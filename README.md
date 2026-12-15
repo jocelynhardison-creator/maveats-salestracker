@@ -1,41 +1,74 @@
 # Maverick Eats Sales Analytics System
 
-A Python command-line program for recording Maverick Eats menu sales and viewing simple sales analytics.
+**Developer:** Jocelyn Hardison
+
+**Business:** Maverick Eats LLC
+
+**Tagline:** Where Flavor and Quality Meet
+
+## Project Overview
+
+The Maverick Eats Sales Analytics System is a Python application designed to help small food businesses track sales, calculate revenue, and analyze menu item popularity.
+
+This application was developed as a beginner Python capstone project to demonstrate how programming can solve real-world business problems.
 
 ## Features
 
-- View the food menu and prices
-- Record quantities sold
-- Calculate sales percentage and revenue
-- Identify the best-selling item(s)
-- Save sales data to `sales.json`
-- Reload saved sales when the program starts
+- Display menu items and prices
+- Record sales and quantities
+- Calculate total items sold
+- Calculate individual sales percentages
+- Calculate total revenue
+- Identify best-selling menu items
+- Save and retrieve sales data using JSON
+- Validate user input
 
-## Requirements
+## Technologies Used
 
-- Python 3
+- Python
+- UV
+- JSON
+- Git
+- GitHub
 
-## Run the Program
+## Python Concepts Demonstrated
 
-From the project directory, run:
+- Variables and data types
+- Dictionaries
+- Functions
+- For and while loops
+- Conditional statements
+- Arithmetic operations
+- Exception handling
+- File management
 
-```bash
-python3 main.py
-```
+## How to Run the Application
 
-On Windows, the command may be:
+Install Python and UV.
 
-```bash
-python main.py
-```
+Clone the repository and navigate to the project directory.
 
-## Menu Options
+Run:
 
-1. View the food menu
-2. Record a sale
-3. View the sales report
-4. View the best-selling item(s)
-5. Save sales
-6. Exit
+`uv sync`
 
-Sales are automatically saved in `sales.json` when a sale is recorded or the program exits.
+`uv run main.py`
+
+Follow the on-screen instructions to record sales and generate reports.
+
+## Future Improvements
+
+- Inventory management
+- Food cost calculations
+- Profit margin analysis
+- Weekly and monthly reports
+- Graphical user interface
+- Catering order management
+
+## Author
+
+Jocelyn Hardison
+
+Founder of Maverick Eats LLC
+
+Developed as a Python programming capstone project.
